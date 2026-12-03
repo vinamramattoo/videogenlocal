@@ -1,0 +1,8 @@
+# VideoGen Studio UI & environment helpers
+python-dotenv>=1.0.0
+requests>=2.31.0
+streamlit>=1.40.0
+
+# Vendored VideoGen engine dependencies & editable local package
+-r engine/requirements.txt
+-e ./engine
